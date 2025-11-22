@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevBazm's Quiz | Test Your Knowledge</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      
+      
+
+    </style>
+</head>
+<body class="bg-gray-100 antialiased">
+
+    <div id="quizApp" class="quiz-container">
+        
+        <div id="homeScreen" class="text-center transition-opacity duration-500 ease-in-out">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-4">The Ultimate Tech Quiz</h1>
+            <p class="text-gray-600 mb-8 text-lg">Test your knowledge on the world of programming and technology. You have 60 seconds to answer 5 challenging questions!</p>
+            <button id="startButton" class="primary-btn bg-blue-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-300">
+                Start Quiz
+            </button>
+        </div>
+
+        <div id="quizScreen" class="hidden transition-opacity duration-500 ease-in-out">
+            
+            <div class="mb-6 space-y-3">
+         
+                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                    <div id="progressBar" class="h-full bg-blue-500 rounded-full" style="width: 0%"></div>
+                </div>
+                
+               
+                <div class="flex justify-between items-center text-sm font-medium text-gray-600">
+                    <span id="questionCount">Question 1 of 5</span>
+                    <span id="timer" class="flex items-center text-red-600">
+                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span id="timerValue">60s</span> remaining
+                    </span>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-lg mb-6 border border-gray-200">
+                <h2 id="questionText" class="text-xl font-semibold text-gray-900 leading-relaxed">
+                  
+                </h2>
+            </div>
+         
+            <div id="optionsContainer" class="space-y-3">
+      
+            </div>
+
+            <div class="mt-8 flex justify-end space-x-4">
+                <button id="nextButton" class="primary-btn bg-blue-500 text-white font-semibold py-2 px-6 rounded-lg shadow-md hover:bg-blue-600 disabled:opacity-50" disabled>
+                    Next Question
+                </button>
+                <button id="submitButton" class="primary-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-lg shadow-md hover:bg-green-600 hidden disabled:opacity-50" disabled>
+                    Submit Quiz
+                </button>
+            </div>
+        </div>
+
+        <div id="resultScreen" class="hidden text-center transition-opacity duration-500 ease-in-out">
+            <svg id="resultIcon" class="w-20 h-20 mx-auto mb-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <h2 class="text-3xl font-bold text-gray-900 mb-2">Quiz Finished!</h2>
+            <p class="text-xl text-gray-700 mb-6">Your Score:</p>
+            <p id="scoreText" class="text-6xl font-extrabold text-blue-600 mb-6">0 / 5</p>
+            <p id="feedbackMessage" class="text-2xl font-semibold mb-8 text-gray-800">Excellent work!</p>
+            
+            <button id="restartButton" class="primary-btn bg-blue-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-300">
+                Restart Quiz
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
